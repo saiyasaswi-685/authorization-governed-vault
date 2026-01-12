@@ -7,7 +7,7 @@ are allowed only after explicit on-chain validation of off-chain generated
 authorizations.
 
 The system is composed of two smart contracts with clearly separated
-responsibilities:
+responsibilities
 
 - SecureVault: Holds funds and executes withdrawals
 - AuthorizationManager: Validates and consumes withdrawal authorizations
